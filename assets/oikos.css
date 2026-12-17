@@ -1,0 +1,14 @@
+.material-symbols-outlined{display:inline-block;width:1em;height:1em;line-height:1!important;box-sizing:content-box;overflow:hidden;white-space:nowrap;direction:ltr;vertical-align:middle}
+[hidden]{display:none!important}
+html{scroll-padding-top:110px}
+.tab-btn[aria-selected="true"]{background:rgba(23,24,80,.05);color:#171850;border-left-color:#171850}
+.chip[aria-pressed="true"]{background:#171850;color:#fff;border-color:#171850}
+dialog{padding:0;border:0;max-width:min(560px,92vw);width:100%}
+dialog::backdrop{background:rgba(23,24,80,.45)}
+.locked{opacity:.45;pointer-events:none}
+.quiz-opt[data-state="right"]{background:#BAFDF5;border-color:#02544E}
+.quiz-opt[data-state="wrong"]{background:#FFDAD7;border-color:#B12227}
+.step-dot[data-state="done"]{background:#02544E;color:#fff;border-color:#02544E}
+.step-dot[data-state="current"]{background:#E69D48;color:#171850;border-color:#E69D48}
+mark{background:#FFEEE0;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Oikos</title>
+  <meta name="claude:search" content="Oikos home page for NSDE Foundation volunteers: quick links, notice board, calendar, shout-outs and achievement numbers. An intranet front page in navy, orange and green.">
+  <meta name="description" content="The internal home of NSDE Foundation.">
+  <link rel="icon" href="assets/oikos-mark.svg">
+  <link rel="stylesheet" href="assets/oikos-tw.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Lora:wght@600;700&amp;family=Montserrat:wght@500;600;700&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/oikos.css">
+</head>
+<body class="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body antialiased">
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-page-pad-mobile lg:px-page-pad h-[72px] lg:h-[88px] flex items-center gap-xl lg:gap-2xl">
+      <a href="index.html" class="flex items-center gap-xs shrink-0" aria-label="Oikos home"><span class="font-label text-headline-lg font-bold tracking-wide text-light-primary leading-none">OI</span><img src="assets/oikos-mark.svg" alt="" class="h-[40px] lg:h-[50px] w-auto" aria-hidden="true"><span class="font-label text-headline-lg font-bold tracking-wide text-light-primary leading-none">KOS</span></a>
+      <nav class="hidden lg:flex items-center justify-between flex-1 gap-lg" aria-label="Primary"><a href="index.html" aria-current="page" class="font-title text-title-sm font-semibold text-light-primary py-xs border-b-[3px] border-light-secondary">Home</a><a href="departments.html" class="font-title text-title-sm text-light-primary py-xs border-b-[3px] border-transparent hover:border-light-secondary transition-colors duration-block-hover">Departments</a><a href="projects.html" class="font-title text-title-sm text-light-primary py-xs border-b-[3px] border-transparent hover:border-light-secondary transition-colors duration-block-hover">Projects</a><a href="tasks.html" class="font-title text-title-sm text-light-primary py-xs border-b-[3px] border-transparent hover:border-light-secondary transition-colors duration-block-hover">Tasks</a><a href="learning.html" class="font-title text-title-sm text-light-primary py-xs border-b-[3px] border-transparent hover:border-light-secondary transition-colors duration-block-hover">Learning</a><a href="my-oikos.html"  class="group inline-flex items-center gap-sm rounded-pill bg-light-surface text-light-primary hover:bg-light-primary hover:text-light-on-primary border-2 border-light-primary pr-lg pl-xs py-xs font-label text-label-lg uppercase tracking-wider transition-colors duration-block-hover">
+          <img src="assets/mosawer.webp" alt="" class="w-8 h-8 rounded-full object-cover">
+          <span class="inline-flex items-baseline gap-xs"><span class="text-label-sm">MY</span><span>OIKOS</span></span></a></nav>
+      <div class="flex items-center gap-xs ml-auto lg:ml-0 shrink-0">
+        <div class="relative">
+          <button type="button" id="apps-toggle" aria-label="Google apps" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center justify-center w-11 h-11 rounded-pill text-light-primary hover:bg-light-surface-container"><span class="material-symbols-outlined text-[22px] " aria-hidden="true">apps</span></button>
+          <div id="apps-menu" hidden class="absolute right-0 top-[calc(100%+8px)] min-w-[200px] bg-light-surface border border-light-outline-variant shadow-[0_10px_28px_rgba(23,24,80,0.14)] p-sm z-40">
+            <p class="font-label text-label-sm uppercase text-light-on-surface-variant px-md py-xs">Google Workspace</p><a href="https://mail.google.com" target="_blank" rel="noopener" class="flex items-center gap-md px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container"><span class="w-2.5 h-2.5 rounded-full bg-light-error shrink-0"></span><span>Gmail</span></a><a href="https://drive.google.com" target="_blank" rel="noopener" class="flex items-center gap-md px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container"><span class="w-2.5 h-2.5 rounded-full bg-light-tertiary shrink-0"></span><span>Drive</span></a><a href="https://calendar.google.com" target="_blank" rel="noopener" class="flex items-center gap-md px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container"><span class="w-2.5 h-2.5 rounded-full bg-light-primary shrink-0"></span><span>Calendar</span></a><a href="https://meet.google.com" target="_blank" rel="noopener" class="flex items-center gap-md px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container"><span class="w-2.5 h-2.5 rounded-full bg-light-secondary shrink-0"></span><span>Meet</span></a>
+          </div>
+        </div>
+        <div class="relative lg:hidden">
+          <button type="button" id="menu-toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center justify-center w-11 h-11 rounded-pill text-light-primary hover:bg-light-surface-container"><span class="material-symbols-outlined text-[24px] " aria-hidden="true">menu</span></button>
+          <div id="mobile-menu" hidden class="absolute right-0 top-[calc(100%+8px)] min-w-[220px] bg-light-surface border border-light-outline-variant shadow-[0_10px_28px_rgba(23,24,80,0.14)] p-sm z-40"><a href="index.html" class="block px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container">Home</a><a href="departments.html" class="block px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container">Departments</a><a href="projects.html" class="block px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container">Projects</a><a href="tasks.html" class="block px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container">Tasks</a><a href="learning.html" class="block px-md py-sm font-body text-body-md text-light-primary hover:bg-light-surface-container">Learning</a><a href="my-oikos.html" class="block px-md py-sm font-label text-label-lg uppercase text-light-primary hover:bg-light-surface-container">My Oikos</a></div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section class="border-b border-light-outline-variant">
+    <div class="max-w-[1200px] mx-auto px-page-pad-mobile lg:px-page-pad py-2xl lg:py-section-sm grid grid-cols-1 lg:grid-cols-[1fr_280px] gap-xl lg:gap-2xl items-center">
+      <div class="flex flex-col gap-sm">
+        <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-primary">Welcome, Mosawer.</h1>
+        <p class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface-variant">Let's make change happen today.</p>
+        <span class="block w-16 h-1 bg-light-secondary mt-sm"></span>
+      </div>
+      <a href="onboarding.html" class="bg-light-surface border border-light-outline-variant p-xl flex flex-col items-center justify-center gap-md min-h-[180px] hover:bg-light-surface-container/40">
+        <img src="assets/oikos-mark.svg" alt="" class="h-[88px] w-auto" aria-hidden="true">
+        <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Your onboarding: <span data-onb-mini>0 of 5</span></span>
+        <span class="w-full h-2 bg-light-surface-container"><span class="block h-full bg-light-tertiary" data-onb-mini-bar style="width:0%"></span></span>
+      </a>
+    </div>
+  </section><main class="flex-1 w-full max-w-[1200px] mx-auto px-page-pad-mobile lg:px-page-pad py-2xl flex flex-col gap-2xl">
+    <nav class="grid grid-cols-2 lg:grid-cols-4 gap-grid-gap" aria-label="Quick links"><a href="my-oikos.html#tasks" class="flex flex-col items-center justify-center gap-md p-xl min-h-[124px] h-full bg-light-surface border border-light-outline-variant border-b-[3px] border-b-light-primary transition-transform duration-200 hover:-translate-y-[2px]"><span class="material-symbols-outlined text-[34px] text-light-primary" aria-hidden="true">assignment_turned_in</span><span class="font-title text-title-lg text-light-primary">My tasks</span></a><a href="my-oikos.html#documents" class="flex flex-col items-center justify-center gap-md p-xl min-h-[124px] h-full bg-light-surface border border-light-outline-variant border-b-[3px] border-b-light-tertiary transition-transform duration-200 hover:-translate-y-[2px]"><span class="material-symbols-outlined text-[34px] text-light-tertiary" aria-hidden="true">folder_open</span><span class="font-title text-title-lg text-light-primary">My documents</span></a><a href="policy.html" class="flex flex-col items-center justify-center gap-md p-xl min-h-[124px] h-full bg-light-surface border border-light-outline-variant border-b-[3px] border-b-light-error transition-transform duration-200 hover:-translate-y-[2px]"><span class="material-symbols-outlined text-[34px] text-light-error" aria-hidden="true">verified_user</span><span class="font-title text-title-lg text-light-primary">Policy</span></a><a href="qa.html" class="flex flex-col items-center justify-center gap-md p-xl min-h-[124px] h-full bg-light-surface border border-light-outline-variant border-b-[3px] border-b-light-secondary transition-transform duration-200 hover:-translate-y-[2px]"><span class="material-symbols-outlined text-[34px] text-light-secondary" aria-hidden="true">help</span><span class="font-title text-title-lg text-light-primary">Q&amp;A</span></a></nav>
+    <section class="flex flex-col gap-lg" aria-label="Search and shortcuts">
+      <form id="home-search-form" role="search" class="relative flex items-center w-full"><span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-lg pointer-events-none" aria-hidden="true">search</span><input type="search" aria-label="Search OIKOS" placeholder="Search OIKOS" class="w-full h-12 border border-light-outline bg-light-surface pl-12 pr-xl font-body text-body-md focus:border-light-primary focus:ring-0"></form>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-grid-gap"><a href="connect.html" class="flex items-center justify-between px-xl py-lg min-h-[60px] bg-light-surface border border-light-outline-variant border-l-[3px] border-l-light-primary hover:bg-light-surface-container/50 transition-colors"><span class="font-title text-title-lg text-light-primary">Connect</span><span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">arrow_forward</span></a><a href="learning.html" class="flex items-center justify-between px-xl py-lg min-h-[60px] bg-light-surface border border-light-outline-variant border-l-[3px] border-l-light-tertiary hover:bg-light-surface-container/50 transition-colors"><span class="font-title text-title-lg text-light-primary">Learning</span><span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">arrow_forward</span></a><a href="onboarding.html" class="flex items-center justify-between px-xl py-lg min-h-[60px] bg-light-surface border border-light-outline-variant border-l-[3px] border-l-light-secondary hover:bg-light-surface-container/50 transition-colors"><span class="font-title text-title-lg text-light-primary">Onboarding</span><span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">arrow_forward</span></a></div>
+    </section>
+    <div class="grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-2xl lg:gap-board-gap items-start pt-md">
+      <section class="flex flex-col">
+        <div class="border-b border-light-outline-variant pb-md mb-md"><h2 class="font-headline text-headline-md text-light-primary uppercase">Notice board</h2></div>
+        <article class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-xl py-xl border-b border-light-outline-variant">
+          <a href="notices.html#welcome" class="aspect-[16/10.5] border border-light-outline-variant overflow-hidden block"><svg viewBox="0 0 200 131" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="131" fill="#171850"/><circle cx="160" cy="20" r="55" fill="#E69D48"/><circle cx="40" cy="120" r="40" fill="#02544E"/><circle cx="100" cy="66" r="26" fill="none" stroke="#FFFFFF" stroke-width="6"/><circle cx="100" cy="66" r="9" fill="#B12227"/></svg></a>
+          <div class="flex flex-col items-start gap-xs">
+            <span class="inline-block rounded-tag px-md py-xs font-label text-label-sm uppercase bg-light-primary/10 text-light-primary">Welcome</span>
+            <h3 class="font-body text-title-md text-light-primary"><a href="notices.html#welcome" class="hover:underline">Welcome to NSDE!</a></h3>
+            <p class="font-body text-body-sm text-light-on-surface">A warm welcome to everyone who joined us this month. Here is where to start, who to ask, and what to expect in your first weeks.</p>
+            <div class="flex items-center gap-sm mt-xs font-body text-caption text-light-on-surface-variant"><span class="inline-grid place-items-center w-6 h-6 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shrink-0">B</span><span>The Board · 12 December · 24 views</span></div>
+          </div></article><article class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-xl py-xl border-b border-light-outline-variant">
+          <a href="notices.html#tiktok" class="aspect-[16/10.5] border border-light-outline-variant overflow-hidden block"><svg viewBox="0 0 200 131" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="131" fill="#B12227"/><rect x="62" y="18" width="76" height="98" rx="12" fill="#222121"/><rect x="70" y="30" width="60" height="74" rx="4" fill="#EFEFEF"/><path d="M92 54 L112 67 L92 80 Z" fill="#B12227"/><circle cx="30" cy="30" r="14" fill="#E69D48"/><circle cx="172" cy="104" r="18" fill="#E69D48"/></svg></a>
+          <div class="flex flex-col items-start gap-xs">
+            <span class="inline-block rounded-tag px-md py-xs font-label text-label-sm uppercase bg-light-error-container text-light-on-error-container">Open call</span>
+            <h3 class="font-body text-title-md text-light-primary"><a href="notices.html#tiktok" class="hover:underline">We need volunteers for our TikTok campaign</a></h3>
+            <p class="font-body text-body-sm text-light-on-surface">Are you good with short videos, editing or ideas? The Communications team has three open tasks for January. Pick one up in Tasks.</p>
+            <div class="flex items-center gap-sm mt-xs font-body text-caption text-light-on-surface-variant"><span class="inline-grid place-items-center w-6 h-6 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shrink-0">C</span><span>Communications · 10 December · 41 views</span></div>
+          </div></article><article class="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-xl py-xl border-b border-light-outline-variant">
+          <a href="notices.html#linkedin" class="aspect-[16/10.5] border border-light-outline-variant overflow-hidden block"><svg viewBox="0 0 200 131" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="131" fill="#02544E"/><g stroke="#EFEFEF" stroke-width="3"><line x1="60" y1="40" x2="100" y2="70"/><line x1="140" y1="36" x2="100" y2="70"/><line x1="100" y1="70" x2="72" y2="104"/><line x1="100" y1="70" x2="136" y2="100"/></g><circle cx="100" cy="70" r="16" fill="#E69D48"/><circle cx="60" cy="40" r="11" fill="#FFFFFF"/><circle cx="140" cy="36" r="11" fill="#FFFFFF"/><circle cx="72" cy="104" r="11" fill="#FFFFFF"/><circle cx="136" cy="100" r="11" fill="#FFFFFF"/></svg></a>
+          <div class="flex flex-col items-start gap-xs">
+            <span class="inline-block rounded-tag px-md py-xs font-label text-label-sm uppercase bg-light-tertiary-container text-light-on-tertiary-container">Learning tip</span>
+            <h3 class="font-body text-title-md text-light-primary"><a href="notices.html#linkedin" class="hover:underline">How to use LinkedIn effectively for nonprofits</a></h3>
+            <p class="font-body text-body-sm text-light-on-surface">Five simple steps to share our work, grow your network and describe your NSDE role the right way.</p>
+            <div class="flex items-center gap-sm mt-xs font-body text-caption text-light-on-surface-variant"><span class="inline-grid place-items-center w-6 h-6 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-lg shrink-0">H</span><span>HR · 8 December · 17 views</span></div>
+          </div></article>
+        <div class="pt-lg"><a href="notices.html" class="font-body text-body-sm font-semibold text-light-primary border-b-2 border-light-secondary">See all notices</a></div>
+      </section>
+      <aside class="flex flex-col gap-xl">
+        <div class="bg-light-surface border border-light-outline-variant p-lg">
+          <div class="flex items-center justify-between mb-md"><button type="button" data-soon="Other months come with Google Calendar" aria-label="Previous month" class="w-8 h-8 hover:bg-light-surface-container"><span class="material-symbols-outlined text-[18px] " aria-hidden="true">arrow_back</span></button><span class="font-title text-title-sm text-light-primary">December 2026</span><button type="button" data-soon="Other months come with Google Calendar" aria-label="Next month" class="w-8 h-8 hover:bg-light-surface-container"><span class="material-symbols-outlined text-[18px] " aria-hidden="true">arrow_forward</span></button></div>
+          <div id="cal-grid" class="grid grid-cols-7 gap-xs text-center font-body text-caption"></div>
+          <p class="mt-md flex items-center gap-sm font-body text-caption text-light-on-surface-variant"><span class="w-2 h-2 rounded-full bg-light-secondary"></span>Team meeting or event · <a href="my-oikos.html#meetings" class="underline">My meetings</a></p>
+        </div>
+        <div class="flex flex-col gap-sm"><h3 class="font-label text-label-md uppercase text-light-on-surface-variant">Special dates</h3><div class="grid grid-cols-[52px_1fr_auto] items-center gap-sm bg-light-surface border border-light-outline-variant p-md">
+            <div class="text-center border-r border-light-outline-variant pr-sm leading-tight"><span class="block font-display text-headline-sm text-light-primary tabular-nums">24</span><span class="block font-label text-label-sm uppercase text-light-on-surface-variant">Jan</span></div>
+            <span class="font-body text-body-sm font-semibold text-light-primary leading-snug">International Day of Education</span><span class="inline-block rounded-tag px-md py-xs font-label text-label-sm uppercase bg-light-primary/10 text-light-primary !px-sm">Education</span></div><div class="grid grid-cols-[52px_1fr_auto] items-center gap-sm bg-light-surface border border-light-outline-variant p-md">
+            <div class="text-center border-r border-light-outline-variant pr-sm leading-tight"><span class="block font-display text-headline-sm text-light-primary tabular-nums">8</span><span class="block font-label text-label-sm uppercase text-light-on-surface-variant">Mar</span></div>
+            <span class="font-body text-body-sm font-semibold text-light-primary leading-snug">International Women's Day</span><span class="inline-block rounded-tag px-md py-xs font-label text-label-sm uppercase bg-light-error-container text-light-on-error-container !px-sm">Equality</span></div><div class="grid grid-cols-[52px_1fr_auto] items-center gap-sm bg-light-surface border border-light-outline-variant p-md">
+            <div class="text-center border-r border-light-outline-variant pr-sm leading-tight"><span class="block font-display text-headline-sm text-light-primary tabular-nums">20</span><span class="block font-label text-label-sm uppercase text-light-on-surface-variant">Jun</span></div>
+            <span class="font-body text-body-sm font-semibold text-light-primary leading-snug">World Refugee Day</span><span class="inline-block rounded-tag px-md py-xs font-label text-label-sm uppercase bg-light-tertiary-container text-light-on-tertiary-container !px-sm">Solidarity</span></div></div>
+        <div class="flex flex-col gap-sm">
+          <div class="flex items-center justify-between"><h3 class="font-label text-label-md uppercase text-light-on-surface-variant">Shout-outs</h3><a href="connect.html#shoutouts" class="font-label text-label-sm uppercase text-light-primary border-b-2 border-light-secondary">Connect</a></div>
+          <ul class="flex flex-col gap-sm"><li class="p-md bg-light-secondary-container border-l-[4px] border-l-light-secondary"><p class="font-body text-body-sm text-light-on-surface">Thanks Yasmin for jumping in on the phonics deck so fast!</p><p class="font-body text-caption text-light-on-surface-variant mt-xs">From Fatima · Monday</p></li><li class="p-md bg-light-secondary-container border-l-[4px] border-l-light-secondary"><p class="font-body text-body-sm text-light-on-surface">Big thanks to the whole Fundraising team for the December appeal.</p><p class="font-body text-caption text-light-on-surface-variant mt-xs">From the Board · Friday</p></li></ul>
+        </div>
+      </aside>
+    </div>
+    <section class="flex flex-col gap-lg pt-lg">
+      <div class="flex flex-wrap items-baseline justify-between gap-md border-b border-light-outline-variant pb-md"><h2 class="font-headline text-headline-md text-light-primary uppercase">Our achievements</h2></div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-grid-gap"><article class="bg-light-surface border border-light-outline-variant px-lg py-xl text-center flex flex-col items-center justify-between h-full"><span class="font-label text-label-md text-light-on-surface-variant uppercase">Afghan students</span><span class="font-display text-display-metric text-light-primary my-xs tabular-nums">1,000+</span><p class="font-body text-body-sm text-light-on-surface">reached through our projects</p><span class="block w-8 h-1 bg-light-secondary mt-lg"></span></article><article class="bg-light-surface border border-light-outline-variant px-lg py-xl text-center flex flex-col items-center justify-between h-full"><span class="font-label text-label-md text-light-on-surface-variant uppercase">Volunteers</span><span class="font-display text-display-metric text-light-primary my-xs tabular-nums">50+</span><p class="font-body text-body-sm text-light-on-surface">working with NSDE</p><span class="block w-8 h-1 bg-light-secondary mt-lg"></span></article><article class="bg-light-surface border border-light-outline-variant px-lg py-xl text-center flex flex-col items-center justify-between h-full"><span class="font-label text-label-md text-light-on-surface-variant uppercase">Active projects</span><span class="font-display text-display-metric text-light-primary my-xs tabular-nums">2</span><p class="font-body text-body-sm text-light-on-surface">running right now</p><span class="block w-8 h-1 bg-light-secondary mt-lg"></span></article><article class="bg-light-surface border border-light-outline-variant px-lg py-xl text-center flex flex-col items-center justify-between h-full"><span class="font-label text-label-md text-light-on-surface-variant uppercase">Partnerships</span><span class="font-display text-display-metric text-light-primary my-xs tabular-nums">3</span><p class="font-body text-body-sm text-light-on-surface">with partner organisations</p><span class="block w-8 h-1 bg-light-secondary mt-lg"></span></article></div>
+    </section></main>
+  <footer class="bg-light-primary text-light-on-primary mt-section-sm">
+    <div class="max-w-[1200px] mx-auto px-page-pad-mobile lg:px-page-pad">
+      <div class="grid grid-cols-1 md:grid-cols-[1.4fr_1fr_1fr] gap-2xl py-2xl">
+        <div>
+          <a href="index.html" class="inline-flex items-center gap-xs bg-light-surface px-lg py-md"><span class="font-label text-headline-md font-bold tracking-wide text-light-primary leading-none">OI</span><img src="assets/oikos-mark.svg" alt="" class="h-[44px] w-auto" aria-hidden="true"><span class="font-label text-headline-md font-bold tracking-wide text-light-primary leading-none">KOS</span></a>
+          <p class="mt-md font-label text-body-sm text-light-surface-container max-w-[340px]"><strong class="text-light-secondary">OIKOS</strong> · Online Infrastructure for Knowledge, Organisation and Support</p>
+        </div>
+        <div>
+          <h4 class="font-label text-label-md uppercase text-light-secondary mb-md">Oikos</h4>
+          <ul class="flex flex-col gap-xs font-body text-body-md">
+            <li><a href="policy.html" class="hover:text-light-secondary">Policy</a></li>
+            <li><a href="qa.html" class="hover:text-light-secondary">Q&amp;A</a></li>
+            <li><a href="#privacy" data-soon="The privacy notice is being written. See the to-do list." class="hover:text-light-secondary">Privacy</a></li>
+            <li><a href="my-oikos.html" class="hover:text-light-secondary">My Oikos</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-label text-label-md uppercase text-light-secondary mb-md">NSDE Foundation</h4>
+          <ul class="flex flex-col gap-xs font-body text-body-md">
+            <li><a href="https://nsdefoundation.org" target="_blank" rel="noopener" class="hover:text-light-secondary">nsdefoundation.org</a></li>
+            <li><a href="mailto:contact@nsdefoundation.org" class="hover:text-light-secondary">contact@nsdefoundation.org</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-light-on-primary/15 py-lg flex flex-wrap items-center justify-between gap-sm font-body text-caption text-light-outline">
+        <span>NSDE Foundation © 2026 · Oikos proof of concept · sample data</span><span>Built on Google Workspace</span>
+      </div>
+    </div>
+  </footer>
+  <div class="fixed right-md bottom-md bg-light-error text-light-on-error font-label text-label-sm uppercase px-md py-xs rounded-pill z-50">DEMO</div>
+  <div id="toast" class="fixed left-1/2 bottom-xl -translate-x-1/2 translate-y-32 bg-light-surface text-light-primary border border-light-primary px-xl py-md rounded-pill font-body text-body-sm transition-transform duration-300 z-50 shadow-[0_10px_28px_rgba(23,24,80,0.14)] max-w-[90vw] text-center" role="status" aria-live="polite"></div>
+  <script src="assets/oikos.js"></script>
+</body></html>
